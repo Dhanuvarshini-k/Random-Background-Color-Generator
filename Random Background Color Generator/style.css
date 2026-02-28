@@ -1,0 +1,23 @@
+#heading {
+  color: #000f84;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+div {
+  margin-bottom: 15px;
+  text-align: center;
+}
+#changebutton {
+  background-color: #000f84;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+p {
+  font-size: 18px;
+  color: #333;
+}
